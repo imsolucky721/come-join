@@ -1,0 +1,1530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width,initial-scale=1.0">
+
+<title>
+Jaycel & Christian | Wedding Invitation
+</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:22px;
+
+    color:#fff;
+
+    line-height:1.7;
+
+}
+.main-title{
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:64px;
+
+    font-weight:700;
+
+    color:#FFD700;
+
+    text-align:center;
+
+    letter-spacing:2px;
+
+    margin-bottom:20px;
+
+}
+
+/* ===========================
+VIDEO
+=========================== */
+
+#bgVideo{
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+height:100%;
+
+object-fit:cover;
+
+z-index:-3;
+
+}
+
+.overlay{
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+height:100%;
+
+background:rgba(5,35,15,.55);
+
+z-index:-2;
+
+}
+
+/* ===========================
+WELCOME
+=========================== */
+
+#welcome{
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+height:100%;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+background:rgba(0,0,0,.72);
+
+z-index:999;
+
+transition:1s;
+
+}
+
+.cover{
+
+padding:30px;
+
+animation:fade 1.5s;
+
+}
+
+.cover h1{
+
+font-family:'Cormorant Garamond',serif;
+
+font-size:64px;
+
+color:#FFD700;
+
+line-height:1;
+
+}
+
+.cover .and{
+
+font-size:45px;
+
+margin:12px;
+
+color:#FFD700;
+
+}
+
+.cover p{
+
+margin:20px;
+
+font-size:20px;
+
+}
+
+.cover button{
+
+padding:16px 40px;
+
+border:none;
+
+border-radius:40px;
+
+background:#198754;
+
+color:white;
+
+font-size:18px;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+.cover button:hover{
+
+transform:scale(1.05);
+
+background:#14532d;
+
+}
+
+/* ===========================
+MAIN CARD
+=========================== */
+
+.container{
+
+    width:min(900px,90%);
+    margin:40px auto;
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+
+    text-align:center;
+
+    padding:50px;
+
+    background:rgba(255,255,255,.10);
+    backdrop-filter:blur(15px);
+
+    border-radius:25px;
+
+}
+.container h1,
+.container h2,
+.container h3,
+.container h4,
+.container h5,
+.container p{
+
+    text-align:center;
+    width:100%;
+
+}
+
+.card{
+
+margin-top:35px;
+
+background:rgba(255,255,255,.12);
+
+backdrop-filter:blur(14px);
+
+padding:35px;
+
+border-radius:25px;
+
+box-shadow:0 10px 30px rgba(0,0,0,.35);
+
+animation:fadeUp 1.5s;
+
+}
+
+.title{
+
+font-family:'Cormorant Garamond',serif;
+
+font-size:58px;
+
+color:#FFD700;
+
+}
+
+.subtitle{
+
+margin-top:10px;
+
+font-size:18px;
+
+}
+
+.names{
+
+    text-align:center;
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:78px;
+
+    color:#FFD700;
+
+    line-height:1.1;
+
+    margin:40px 0;
+
+    text-shadow:
+        0 0 10px rgba(255,215,0,.35);
+
+}
+.names h1,
+.names h2,
+.names p{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:78px;
+
+    font-weight:400;
+
+    margin:0;
+
+}
+
+.gold{
+
+color:#FFD700;
+
+}
+
+.section h2{
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:44px;
+
+    font-weight:600;
+
+    color:#FFD700;
+
+    text-align:center;
+
+    margin-bottom:20px;
+
+}
+
+.section p,
+.section h2,
+.section h3,
+.section h4{
+
+    text-align:center;
+
+}
+
+.section h2{
+
+color:#FFD700;
+
+margin-bottom:10px;
+
+}
+
+.btn{
+
+display:inline-block;
+
+margin:10px;
+
+padding:14px 30px;
+
+background:#198754;
+
+border-radius:40px;
+
+text-decoration:none;
+
+color:white;
+
+font-weight:bold;
+
+transition:.3s;
+
+}
+
+.btn:hover{
+
+transform:scale(1.05);
+
+background:#14532d;
+
+}
+
+/* ===========================
+COUNTDOWN
+=========================== */
+
+.countdown{
+
+display:flex;
+
+justify-content:center;
+
+gap:15px;
+
+flex-wrap:wrap;
+
+margin-top:20px;
+
+}
+
+.box{
+
+background:white;
+
+color:#14532d;
+
+width:82px;
+
+padding:15px;
+
+border-radius:15px;
+
+}
+
+.box h2{
+
+font-size:28px;
+
+}
+
+/* ===========================
+MUSIC BUTTON
+=========================== */
+
+.music{
+
+position:fixed;
+
+right:18px;
+
+bottom:18px;
+
+width:58px;
+
+height:58px;
+
+border:none;
+
+border-radius:50%;
+
+background:#198754;
+
+color:white;
+
+font-size:24px;
+
+cursor:pointer;
+
+box-shadow:0 8px 20px rgba(0,0,0,.4);
+
+}
+
+/* ===========================
+FOOTER
+=========================== */
+
+footer{
+
+margin-top:45px;
+
+font-size:15px;
+
+opacity:.9;
+
+}
+
+/* ===========================
+ANIMATION
+=========================== */
+
+@keyframes fade{
+
+from{
+
+opacity:0;
+
+}
+
+to{
+
+opacity:1;
+
+}
+
+}
+
+@keyframes fadeUp{
+
+from{
+
+opacity:0;
+
+transform:translateY(40px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+/* ===========================
+MOBILE
+=========================== */
+
+@media(max-width:768px){
+
+.cover h1{
+
+font-size:42px;
+
+}
+
+.cover .and{
+
+font-size:30px;
+
+}
+
+.cover button{
+
+width:220px;
+
+}
+
+.title{
+
+font-size:42px;
+
+}
+
+.names{
+
+font-size:38px;
+
+}
+
+.card{
+
+padding:22px;
+
+}
+
+.btn{
+
+display:block;
+
+width:100%;
+
+margin:10px auto;
+
+}
+
+.box{
+
+width:70px;
+
+padding:10px;
+
+}
+
+.box h2{
+
+font-size:22px;
+
+}
+
+}
+/* ===========================
+ENTOURAGE SLIDER
+=========================== */
+/* ==========================
+3D GLOBE ENTOURAGE
+========================== */
+
+.column h3{
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:38px;
+
+    color:#FFD700;
+
+}
+
+.column h4{
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:28px;
+
+    color:#FFD700;
+
+}
+
+.column p{
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:22px;
+
+    color:#fff;
+
+    margin:5px 0;
+
+}
+/* ===== WEDDING ENTOURAGE ===== */
+
+/* ===========================
+   CONTINUOUS ENTOURAGE
+=========================== */
+
+.entourage-box{
+    width:100%;
+    max-width:900px;
+    height:700px;
+    margin:auto;
+    overflow:hidden;
+    position:relative;
+}
+
+.entourage-track{
+    display:flex;
+    flex-direction:column;
+    animation:continuousScroll 60s linear infinite;
+}
+
+.entourage-page{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:50px;
+    padding:40px;
+    width:100%;
+    box-sizing:border-box;
+}
+
+.column{
+    text-align:center;
+}
+
+.column h3{
+    font-family:'Great Vibes',cursive;
+    font-size:42px;
+    color:#FFD700;
+    margin-bottom:10px;
+}
+
+.column h4{
+    font-family:'Great Vibes',cursive;
+    font-size:30px;
+    color:#FFD700;
+    margin:20px 0 10px;
+}
+
+.column p{
+    margin:8px 0;
+    font-size:20px;
+    line-height:1.6;
+}
+
+@keyframes continuousScroll{
+
+    from{
+        transform:translateY(0);
+    }
+
+    to{
+        transform:translateY(-50%);
+    }
+
+}
+
+@media(max-width:768px){
+
+.entourage-page{
+    grid-template-columns:1fr;
+    gap:30px;
+}
+
+}
+
+p,
+li,
+span,
+label,
+a{
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:22px;
+
+}
+</style>
+
+</head>
+
+<body>
+
+<video autoplay muted loop playsinline id="bgVideo">
+
+<source src="Eheringe2.mp4" type="video/mp4">
+
+</video>
+
+<div class="overlay"></div>
+
+<audio id="music" loop>
+
+<source src="Free Wedding Song.mp4" type="video/mp4">
+
+</audio>
+
+<div id="welcome">
+
+<div class="cover">
+
+<h1>Jaycel</h1>
+
+<div class="and">&</div>
+
+<h1>Christian</h1>
+
+<p>October 10, 2026</p>
+
+<button onclick="openInvite()">
+
+💚 Open Invitation
+
+</button>
+
+</div>
+
+</div>
+<div class="container">
+
+<div class="card">
+
+<div class="title">
+<h1 class="main-title">Wedding Invitation</h1>
+</div>
+
+<p class="subtitle">
+
+Together with our families,<br>
+
+we joyfully invite you to celebrate our marriage.
+
+</p>
+
+<div class="names">
+
+Jaycel
+
+<br>
+
+<span class="gold">&</span>
+
+<br>
+
+Christian
+
+</div>
+
+<!-- Optional Couple Photo -->
+<img src="photo.jpg"
+alt="Jaycel & Christian"
+style="
+width:180px;
+height:180px;
+object-fit:cover;
+border-radius:50%;
+border:5px solid #FFD700;
+margin:20px auto;
+display:block;
+box-shadow:0 8px 20px rgba(0,0,0,.4);
+">
+
+<div class="section">
+
+<h2>💍 Wedding Day</h2>
+
+<h3 class="gold">
+
+October 10, 2026
+
+</h3>
+
+<p>
+
+Saturday • 10:00 AM
+
+</p>
+
+</div>
+
+<div class="section">
+
+<h2>⛪ Ceremony</h2>
+
+<p>
+
+<strong>San Jose Manggagawa Parish</strong>
+
+<br>
+
+Poblacion, Tantangan,
+
+South Cotabato
+
+</p>
+
+</div>
+
+<div class="section">
+
+<h2>🥂 Reception</h2>
+
+<p>
+
+<strong>Acosta Residence</strong>
+
+<br>
+
+Masagana,
+
+Bukay Pait,
+
+Tantangan
+
+</p>
+
+</div>
+
+<div class="section">
+
+<h2>👔 Dress Code</h2>
+
+<p>
+
+<strong>Formal Attire</strong>
+
+</p>
+
+<p>
+
+Theme Color:
+
+<span class="gold">
+
+Emerald Green
+
+</span>
+
+</p>
+
+</div>
+<!-- ===========================
+WEDDING ENTOURAGE
+=========================== -->
+<!-- WEDDING ENTOURAGE -->
+
+<div class="section">
+
+<h2 class="entourage-title">💐 Wedding Entourage</h2>
+
+<div class="entourage-box">
+
+<div class="entourage-track">
+
+    <!-- PAGE 1 -->
+    <div class="entourage-page">
+
+        <div class="column">
+
+            <h3>Principal Sponsors</h3>
+            <h4>Gentlemen</h4>
+
+            <p>Mr. Ranie Galve</p>
+            <p>Mr. Lester Defensor</p>
+            <p>Mr. Rodney James Del Castillo</p>
+            <p>Mr. Archiefloyd Dilangalen</p>
+            <p>Mr. Red Frederick Canumay</p>
+            <p>Mr. Rolly Carmelo</p>
+            <p>Mr. Chito Lalantacon</p>
+            <p>Mr. Sharon Marañon</p>
+            <p>Mr. Delio Las Marias</p>
+            <p>Mr. Romeo Francisco Jr.</p>
+            <p>Mr. Diosdado Corpuz</p>
+            <p>Mr. Nazario Sampaga Jr.</p>
+            <p>Capt. Mark Joed De Guzman</p>
+            <p>Mr. Jerry Acosta</p>
+            <p>Mr. Rodel Sartagoda</p>
+            <p>Mr. Edgardo Belocura</p>
+            <p>Mr. Robert Peneulo</p>
+            <p>Mr. Rodel Dela Cruz</p>
+            <p>Mr. Roger Tanquerido</p>
+
+        </div>
+
+        <div class="column">
+
+            <h3>Principal Sponsors</h3>
+            <h4>Ladies</h4>
+
+            <p>Ms. Marifi Lalantacon</p>
+            <p>Mrs. Glorigen Pareja</p>
+            <p>Mrs. Susan Calanog</p>
+            <p>Mrs. Belinda Lagnaoda</p>
+            <p>Ms. Lenevy Fabale</p>
+            <p>Mrs. Arlene Lagos</p>
+            <p>Mrs. Rhodora Sajor</p>
+            <p>Mrs. Norie Ferrer</p>
+            <p>Mrs. Rodelia Capon</p>
+            <p>Mrs. Felly Dolormente</p>
+            <p>Mrs. Maricel Villas</p>
+            <p>Mrs. Concepcion Hechenova</p>
+            <p>Ms. Jessa Mae Villaruel</p>
+            <p>Ms. Einster Marie Orapa</p>
+            <p>Mrs. Rosalie Carza</p>
+            <p>Mrs. Totsie Lagos</p>
+            <p>Mrs. Albina Miran</p>
+            <p>Mrs. Arlene Tupaz</p>
+            <p>Hon. Mayor Timee Joy Torres-Gozales</p>
+            <p>Mrs. Nenita Fibaldos</p>
+            <p>Mrs. Lorabel Ocampo</p>
+            <p>Mrs. Ofelia Lontiong</p>
+            <p>Mrs. Lucille Jimenez</p>
+            <p>Board Member Jonalette De Pedro</p>
+            <p>SB. Bai Zuherra B. Nor</p>
+            <p>Mrs. Christy Joy Acosta</p>
+            <p>Mrs. Mailene Gambet</p>
+            <p>Mrs. Mary Grace Catamin</p>
+            <p>Mrs. Gina Catamin-Aspera</p>
+            <p>Mrs. Cecilia Malones</p>
+
+        </div>
+
+    </div>
+
+    <!-- PAGE 2 -->
+    <div class="entourage-page">
+
+        <div class="column">
+
+            <h3>Secondary Sponsors</h3>
+
+            <h4>Cord</h4>
+
+            <p>Mr. Rolan Baloca</p>
+            <p>Mrs. Rose Baloca</p>
+
+            <br>
+
+            <h4>Veil</h4>
+
+            <p>Mr. Edwin Silverio</p>
+            <p>Mrs. Mernalyn Silverio</p>
+
+            <br>
+
+            <h4>Candle</h4>
+
+            <p>Mr. Reymar Lacaulan</p>
+            <p>Mrs. Michelle Lacaulan</p>
+
+        </div>
+
+        <div class="column">
+
+            <h3>Principal Entourage</h3>
+
+            <h4>Best Man</h4>
+            <p>Jeason Glendro</p>
+
+            <br>
+
+            <h4>Maid of Honor</h4>
+            <p>Katherine Rose Dolormente</p>
+
+            <br>
+
+            <h4>Little Groom</h4>
+            <p>Jay-R Lavega Jr.</p>
+
+            <br>
+
+            <h4>Little Bride</h4>
+            <p>Angelica Benedicto</p>
+
+        </div>
+
+    </div>
+
+    <!-- PAGE 3 -->
+    <div class="entourage-page">
+
+        <div class="column">
+
+            <h3>Bearers</h3>
+
+            <h4>Ring Bearer</h4>
+            <p>Laurenze Baloca</p>
+
+            <br>
+
+            <h4>Coin Bearer</h4>
+            <p>Rainsthan James Eslabon</p>
+
+            <br>
+
+            <h4>Bible Bearer</h4>
+            <p>Lord Given Gift Retondo</p>
+
+            <br>
+
+            <h4>Flower Girls</h4>
+
+            <p>Rhian Joy Libalib</p>
+            <p>Rogelyn Acosta</p>
+            <p>Julliana Acosta</p>
+            <p>Althea Maroon</p>
+
+        </div>
+
+        <div class="column">
+
+            <h3>Groomsmen</h3>
+
+            <p>Jomer Castro</p>
+            <p>John Loyd Mandac</p>
+            <p>Landrex Baloca</p>
+            <p>Edilberto Dannang</p>
+            <p>Rolex Torres Jr.</p>
+            <p>Junrie Ferrer</p>
+            <p>Peter Paul Las Marias</p>
+            <p>Ruben Lilagan</p>
+            <p>Jeric Castro</p>
+
+        </div>
+
+    </div>
+
+    <!-- PAGE 4 -->
+    <div class="entourage-page">
+
+        <div class="column">
+
+            <h3>Bridesmaids</h3>
+
+            <p>Prencess Jean Calanog</p>
+            <p>Julie Rose Cañeta</p>
+            <p>Jellian Grace Lavega</p>
+            <p>Alaiza Ballares</p>
+            <p>Eliza Marie Lilagan</p>
+            <p>Dorielle Emerald Villanueva</p>
+            <p>Dorienne Sapphire Villanueva</p>
+            <p>Jellian Faith Abugar</p>
+            <p>Twennie Agregado</p>
+
+        </div>
+
+        <div class="column">
+
+            <h3>Parents</h3>
+
+            <h4>Groom's Parents</h4>
+
+            <p>Mr. Reynaldo Acosta</p>
+            <p>Mrs. Alma Acosta</p>
+
+            <br>
+
+            <h4>Bride's Parents</h4>
+
+            <p>Mr. Jovel Castro</p>
+            <p>Mrs. Merlita Castro</p>
+
+        </div>
+
+    </div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Countdown -->
+
+
+
+
+<div class="section">
+
+<h2>
+
+⏳ Countdown
+
+</h2>
+
+<div class="countdown">
+
+<div class="box">
+
+<h2 id="days">0</h2>
+
+Days
+
+</div>
+
+<div class="box">
+
+<h2 id="hours">0</h2>
+
+Hours
+
+</div>
+
+<div class="box">
+
+<h2 id="minutes">0</h2>
+
+Minutes
+
+</div>
+
+<div class="box">
+
+<h2 id="seconds">0</h2>
+
+Seconds
+
+</div>
+
+</div>
+
+</div>
+
+<div class="section">
+
+<a
+class="btn"
+target="_blank"
+href="https://www.google.com/maps/search/Masagana,+Bukay+Pait,+Tantangan">
+
+📍 View Location
+
+</a>
+
+<a
+class="btn"
+href="tel:09929434961">
+
+📞 RSVP
+
+</a>
+
+</div>
+
+<footer>
+
+<h2 style="color:#FFD700;">
+
+💚
+
+</h2>
+
+<p>
+
+<i>
+
+"Two hearts,
+
+one promise,
+
+one beautiful journey."
+
+</i>
+
+</p>
+
+<p style="margin-top:15px;">
+
+We can't wait to celebrate
+
+our special day with you.
+
+❤️
+
+</p>
+
+</footer>
+
+</div>
+
+</div>
+
+<button
+
+class="music"
+
+onclick="toggleMusic()">
+
+🎵
+
+</button>
+
+<script>
+
+/* ============================
+   OPEN INVITATION
+============================ */
+
+const welcome = document.getElementById("welcome");
+const music = document.getElementById("music");
+
+function openInvite(){
+
+    welcome.style.opacity = "0";
+
+    setTimeout(()=>{
+        welcome.style.display="none";
+    },800);
+
+    // Play music after user interaction
+    music.play().catch(()=>{});
+
+}
+
+/* ============================
+   MUSIC BUTTON
+============================ */
+
+function toggleMusic(){
+
+    if(music.paused){
+
+        music.play();
+
+        document.querySelector(".music").innerHTML="🔊";
+
+    }else{
+
+        music.pause();
+
+        document.querySelector(".music").innerHTML="🔇";
+
+    }
+
+}
+
+/* ============================
+   COUNTDOWN
+============================ */
+
+const weddingDate =
+new Date("October 10, 2026 10:00:00").getTime();
+
+const days=document.getElementById("days");
+const hours=document.getElementById("hours");
+const minutes=document.getElementById("minutes");
+const seconds=document.getElementById("seconds");
+
+setInterval(function(){
+
+const now=new Date().getTime();
+
+const distance=weddingDate-now;
+
+if(distance<=0){
+
+days.innerHTML="0";
+hours.innerHTML="0";
+minutes.innerHTML="0";
+seconds.innerHTML="0";
+
+return;
+
+}
+
+days.innerHTML=Math.floor(distance/(1000*60*60*24));
+
+hours.innerHTML=Math.floor(
+(distance%(1000*60*60*24))
+/
+(1000*60*60)
+);
+
+minutes.innerHTML=Math.floor(
+(distance%(1000*60*60))
+/
+(1000*60)
+);
+
+seconds.innerHTML=Math.floor(
+(distance%(1000*60))
+/
+1000
+);
+
+},1000);
+
+/* ============================
+   FADE CONTENT ON SCROLL
+============================ */
+
+const observer=new IntersectionObserver((entries)=>{
+
+entries.forEach(entry=>{
+
+if(entry.isIntersecting){
+
+entry.target.style.opacity="1";
+entry.target.style.transform="translateY(0px)";
+
+}
+
+});
+
+},{threshold:.2});
+
+document.querySelectorAll(".section").forEach(sec=>{
+
+sec.style.opacity="0";
+sec.style.transform="translateY(40px)";
+sec.style.transition="all .8s ease";
+
+observer.observe(sec);
+
+});
+
+/* ============================
+   SMALL MOBILE IMPROVEMENT
+============================ */
+
+window.addEventListener("load",()=>{
+
+window.scrollTo(0,0);
+
+});
+
+</script>
+<style>
+
+/* ===============================
+   GOLD SHIMMER EFFECT
+================================= */
+
+.column p{
+
+    margin:4px 0;
+
+    font-size:19px;
+
+    line-height:1.45;
+
+}
+
+@keyframes glow{
+
+0%{
+
+text-shadow:0 0 5px rgba(255,215,0,.3);
+
+}
+
+50%{
+
+text-shadow:
+0 0 10px gold,
+0 0 20px gold;
+
+}
+
+100%{
+
+text-shadow:0 0 5px rgba(255,215,0,.3);
+
+}
+
+}
+
+/* ===============================
+   FLOATING HEART
+================================= */
+
+.heart{
+
+font-size:32px;
+
+margin-top:35px;
+
+animation:heartbeat 1.6s infinite;
+
+}
+
+@keyframes heartbeat{
+
+0%,100%{
+
+transform:scale(1);
+
+}
+
+50%{
+
+transform:scale(1.25);
+
+}
+
+}
+
+/* ===============================
+   FLOATING MUSIC BUTTON
+================================= */
+
+.music{
+
+transition:.3s;
+
+}
+
+.music:hover{
+
+transform:scale(1.12);
+
+}
+
+/* ===============================
+   MOBILE
+================================= */
+
+@media(max-width:768px){
+
+.container{
+
+padding:15px;
+
+}
+
+.card{
+
+margin-top:20px;
+
+}
+
+footer{
+
+font-size:14px;
+
+}
+
+}
+
+</style>
+
+<script>
+
+/* ===================================
+   CONFETTI WHEN WEDDING DAY ARRIVES
+=================================== */
+
+function celebrate(){
+
+for(let i=0;i<40;i++){
+
+let c=document.createElement("div");
+
+c.innerHTML="🎉";
+
+c.style.position="fixed";
+
+c.style.left=Math.random()*100+"vw";
+
+c.style.top="-30px";
+
+c.style.fontSize="24px";
+
+c.style.zIndex="9999";
+
+c.style.transition="4s linear";
+
+document.body.appendChild(c);
+
+setTimeout(()=>{
+
+c.style.top="110vh";
+
+},50);
+
+setTimeout(()=>{
+
+c.remove();
+
+},4500);
+
+}
+
+}
+
+const eventDate=new Date("October 10, 2026 10:00:00").getTime();
+
+setInterval(()=>{
+
+if(Date.now()>eventDate){
+
+celebrate();
+
+}
+
+},60000);
+
+
+</script>
+
+<footer>
+
+<div class="heart">
+
+💚
+
+</div>
+
+<p style="margin-top:15px;">
+
+Made with ❤️ for
+
+<br><br>
+
+<strong>
+
+Jaycel & Christian
+
+</strong>
+
+</p>
+
+</footer>
+
+</body>
+
+</html>
