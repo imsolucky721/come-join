@@ -594,9 +594,11 @@ ENTOURAGE SLIDER
 }
 /* ===== WEDDING ENTOURAGE ===== */
 
+
 /* ===========================
    CONTINUOUS ENTOURAGE
-=========================== */
+   Natural-height pages, smooth endless loop
+   =========================== */
 
 .entourage-box{
     width:100%;
@@ -605,66 +607,80 @@ ENTOURAGE SLIDER
     margin:auto;
     overflow:hidden;
     position:relative;
+    -webkit-mask-image:linear-gradient(to bottom,transparent 0%,black 4%,black 96%,transparent 100%);
+    mask-image:linear-gradient(to bottom,transparent 0%,black 4%,black 96%,transparent 100%);
 }
 
 .entourage-track{
     display:flex;
     flex-direction:column;
-    animation:continuousScroll 60s linear infinite;
+    will-change:transform;
 }
 
 .entourage-page{
     display:grid;
     grid-template-columns:1fr 1fr;
-    gap:50px;
-    padding:40px;
+    gap:45px;
+    padding:28px 35px 38px;
     width:100%;
     box-sizing:border-box;
+    flex:0 0 auto;
 }
 
 .column{
     text-align:center;
+    min-width:0;
 }
 
 .column h3{
     font-family:'Great Vibes',cursive;
-    font-size:42px;
+    font-size:38px;
     color:#FFD700;
-    margin-bottom:10px;
+    margin:0 0 8px;
+    line-height:1.15;
 }
 
 .column h4{
     font-family:'Great Vibes',cursive;
-    font-size:30px;
+    font-size:27px;
     color:#FFD700;
-    margin:20px 0 10px;
+    margin:14px 0 7px;
+    line-height:1.15;
 }
 
 .column p{
-    margin:8px 0;
-    font-size:20px;
-    line-height:1.6;
+    margin:3px 0;
+    font-size:18px;
+    line-height:1.35;
+    white-space:normal;
 }
 
-@keyframes continuousScroll{
-
-    from{
-        transform:translateY(0);
-    }
-
-    to{
-        transform:translateY(-50%);
-    }
-
-}
+/* JS controls the exact travel distance using the real height
+   of Pages 1–4, so there is no blank space and no jump. */
 
 @media(max-width:768px){
+    .entourage-box{
+        height:680px;
+    }
 
-.entourage-page{
-    grid-template-columns:1fr;
-    gap:30px;
-}
+    .entourage-page{
+        grid-template-columns:1fr;
+        gap:22px;
+        padding:25px 18px 32px;
+    }
 
+    .column h3{
+        font-size:36px;
+    }
+
+    .column h4{
+        font-size:25px;
+    }
+
+    .column p{
+        font-size:17px;
+        line-height:1.35;
+    }
 }
 
 p,
@@ -1067,6 +1083,223 @@ WEDDING ENTOURAGE
 
     </div>
 
+
+    <!-- DUPLICATE SET FOR SEAMLESS LOOP -->
+
+
+    <!-- PAGE 1 -->
+    <div class="entourage-page">
+
+        <div class="column">
+
+            <h3>Principal Sponsors</h3>
+            <h4>Gentlemen</h4>
+
+            <p>Mr. Ranie Galve</p>
+            <p>Mr. Lester Defensor</p>
+            <p>Mr. Rodney James Del Castillo</p>
+            <p>Mr. Archiefloyd Dilangalen</p>
+            <p>Mr. Red Frederick Canumay</p>
+            <p>Mr. Rolly Carmelo</p>
+            <p>Mr. Chito Lalantacon</p>
+            <p>Mr. Sharon Marañon</p>
+            <p>Mr. Delio Las Marias</p>
+            <p>Mr. Romeo Francisco Jr.</p>
+            <p>Mr. Diosdado Corpuz</p>
+            <p>Mr. Nazario Sampaga Jr.</p>
+            <p>Capt. Mark Joed De Guzman</p>
+            <p>Mr. Jerry Acosta</p>
+            <p>Mr. Rodel Sartagoda</p>
+            <p>Mr. Edgardo Belocura</p>
+            <p>Mr. Robert Peneulo</p>
+            <p>Mr. Rodel Dela Cruz</p>
+            <p>Mr. Roger Tanquerido</p>
+
+        </div>
+
+        <div class="column">
+
+            <h3>Principal Sponsors</h3>
+            <h4>Ladies</h4>
+
+            <p>Ms. Marifi Lalantacon</p>
+            <p>Mrs. Glorigen Pareja</p>
+            <p>Mrs. Susan Calanog</p>
+            <p>Mrs. Belinda Lagnaoda</p>
+            <p>Ms. Lenevy Fabale</p>
+            <p>Mrs. Arlene Lagos</p>
+            <p>Mrs. Rhodora Sajor</p>
+            <p>Mrs. Norie Ferrer</p>
+            <p>Mrs. Rodelia Capon</p>
+            <p>Mrs. Felly Dolormente</p>
+            <p>Mrs. Maricel Villas</p>
+            <p>Mrs. Concepcion Hechenova</p>
+            <p>Ms. Jessa Mae Villaruel</p>
+            <p>Ms. Einster Marie Orapa</p>
+            <p>Mrs. Rosalie Carza</p>
+            <p>Mrs. Totsie Lagos</p>
+            <p>Mrs. Albina Miran</p>
+            <p>Mrs. Arlene Tupaz</p>
+            <p>Hon. Mayor Timee Joy Torres-Gozales</p>
+            <p>Mrs. Nenita Fibaldos</p>
+            <p>Mrs. Lorabel Ocampo</p>
+            <p>Mrs. Ofelia Lontiong</p>
+            <p>Mrs. Lucille Jimenez</p>
+            <p>Board Member Jonalette De Pedro</p>
+            <p>SB. Bai Zuherra B. Nor</p>
+            <p>Mrs. Christy Joy Acosta</p>
+            <p>Mrs. Mailene Gambet</p>
+            <p>Mrs. Mary Grace Catamin</p>
+            <p>Mrs. Gina Catamin-Aspera</p>
+            <p>Mrs. Cecilia Malones</p>
+
+        </div>
+
+    </div>
+
+    <!-- PAGE 2 -->
+    <div class="entourage-page">
+
+        <div class="column">
+
+            <h3>Secondary Sponsors</h3>
+
+            <h4>Cord</h4>
+
+            <p>Mr. Rolan Baloca</p>
+            <p>Mrs. Rose Baloca</p>
+
+            <br>
+
+            <h4>Veil</h4>
+
+            <p>Mr. Edwin Silverio</p>
+            <p>Mrs. Mernalyn Silverio</p>
+
+            <br>
+
+            <h4>Candle</h4>
+
+            <p>Mr. Reymar Lacaulan</p>
+            <p>Mrs. Michelle Lacaulan</p>
+
+        </div>
+
+        <div class="column">
+
+            <h3>Principal Entourage</h3>
+
+            <h4>Best Man</h4>
+            <p>Jeason Glendro</p>
+
+            <br>
+
+            <h4>Maid of Honor</h4>
+            <p>Katherine Rose Dolormente</p>
+
+            <br>
+
+            <h4>Little Groom</h4>
+            <p>Jay-R Lavega Jr.</p>
+
+            <br>
+
+            <h4>Little Bride</h4>
+            <p>Angelica Benedicto</p>
+
+        </div>
+
+    </div>
+
+    <!-- PAGE 3 -->
+    <div class="entourage-page">
+
+        <div class="column">
+
+            <h3>Bearers</h3>
+
+            <h4>Ring Bearer</h4>
+            <p>Laurenze Baloca</p>
+
+            <br>
+
+            <h4>Coin Bearer</h4>
+            <p>Rainsthan James Eslabon</p>
+
+            <br>
+
+            <h4>Bible Bearer</h4>
+            <p>Lord Given Gift Retondo</p>
+
+            <br>
+
+            <h4>Flower Girls</h4>
+
+            <p>Rhian Joy Libalib</p>
+            <p>Rogelyn Acosta</p>
+            <p>Julliana Acosta</p>
+            <p>Althea Maroon</p>
+
+        </div>
+
+        <div class="column">
+
+            <h3>Groomsmen</h3>
+
+            <p>Jomer Castro</p>
+            <p>John Loyd Mandac</p>
+            <p>Landrex Baloca</p>
+            <p>Edilberto Dannang</p>
+            <p>Rolex Torres Jr.</p>
+            <p>Junrie Ferrer</p>
+            <p>Peter Paul Las Marias</p>
+            <p>Ruben Lilagan</p>
+            <p>Jeric Castro</p>
+
+        </div>
+
+    </div>
+
+    <!-- PAGE 4 -->
+    <div class="entourage-page">
+
+        <div class="column">
+
+            <h3>Bridesmaids</h3>
+
+            <p>Prencess Jean Calanog</p>
+            <p>Julie Rose Cañeta</p>
+            <p>Jellian Grace Lavega</p>
+            <p>Alaiza Ballares</p>
+            <p>Eliza Marie Lilagan</p>
+            <p>Dorielle Emerald Villanueva</p>
+            <p>Dorienne Sapphire Villanueva</p>
+            <p>Jellian Faith Abugar</p>
+            <p>Twennie Agregado</p>
+
+        </div>
+
+        <div class="column">
+
+            <h3>Parents</h3>
+
+            <h4>Groom's Parents</h4>
+
+            <p>Mr. Reynaldo Acosta</p>
+            <p>Mrs. Alma Acosta</p>
+
+            <br>
+
+            <h4>Bride's Parents</h4>
+
+            <p>Mr. Jovel Castro</p>
+            <p>Mrs. Merlita Castro</p>
+
+        </div>
+
+    </div>
+
+
 </div>
 
 </div>
@@ -1194,6 +1427,73 @@ onclick="toggleMusic()">
 </button>
 
 <script>
+
+/* ============================
+   SEAMLESS ENTOURAGE LOOP
+   Uses the actual height of Pages 1–4.
+   This prevents both blank space and cut/overlapping pages.
+   ============================ */
+
+(function(){
+    const box = document.querySelector(".entourage-box");
+    const track = document.querySelector(".entourage-track");
+    if(!box || !track) return;
+
+    // The HTML contains the original 4 pages followed by an identical
+    // duplicate set. The animation travels exactly the height of the
+    // first set, then starts again at the identical second set.
+    let firstSetHeight = 0;
+    let position = 0;
+    let lastTime = null;
+    const speed = 32; // pixels per second
+
+    function measure(){
+        const pages = Array.from(track.querySelectorAll(".entourage-page"));
+        const half = Math.floor(pages.length / 2);
+
+        if(half < 1) return;
+
+        firstSetHeight = 0;
+        for(let i = 0; i < half; i++){
+            firstSetHeight += pages[i].getBoundingClientRect().height;
+        }
+
+        // Keep the second copy exactly aligned with the first copy.
+        position = ((position % firstSetHeight) + firstSetHeight) % firstSetHeight;
+        track.style.transform = `translate3d(0,${-position}px,0)`;
+    }
+
+    function animate(time){
+        if(lastTime === null) lastTime = time;
+        const delta = Math.min((time - lastTime) / 1000, 0.05);
+        lastTime = time;
+
+        if(firstSetHeight > 0){
+            position += speed * delta;
+
+            if(position >= firstSetHeight){
+                position -= firstSetHeight;
+            }
+
+            track.style.transform = `translate3d(0,${-position}px,0)`;
+        }
+
+        requestAnimationFrame(animate);
+    }
+
+    window.addEventListener("load", () => {
+        requestAnimationFrame(() => {
+            measure();
+            requestAnimationFrame(animate);
+        });
+    });
+
+    window.addEventListener("resize", () => {
+        // Recalculate after the browser has reflowed the columns.
+        clearTimeout(window.__entourageResize);
+        window.__entourageResize = setTimeout(measure, 150);
+    });
+})();
 
 /* ============================
    OPEN INVITATION
