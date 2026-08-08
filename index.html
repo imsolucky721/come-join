@@ -774,7 +774,7 @@ a{
 
 <div class="overlay"></div>
 
-<audio id="music" loop>
+<audio id="music" loop preload="auto" playsinline>
 
 <source src="Free Wedding Song.mp4" type="video/mp4">
 
@@ -1562,15 +1562,32 @@ const music = document.getElementById("music");
 
 function openInvite(){
 
+    // This function runs directly from the user's tap/click.
+    // Mobile browsers are much more likely to allow audio here.
     welcome.style.opacity = "0";
+
+    try{
+        music.load();
+
+        const playPromise = music.play();
+
+        if(playPromise !== undefined){
+            playPromise.catch(()=>{
+                // If the browser delays playback, keep trying on the
+                // next direct touch/click without interrupting the page.
+                document.addEventListener("touchstart", startMusic, {once:true, passive:true});
+                document.addEventListener("click", startMusic, {once:true});
+            });
+        }
+    }catch(e){}
 
     setTimeout(()=>{
         welcome.style.display="none";
     },800);
+}
 
-    // Play music after user interaction
+function startMusic(){
     music.play().catch(()=>{});
-
 }
 
 /* ============================
@@ -1581,9 +1598,9 @@ function toggleMusic(){
 
     if(music.paused){
 
-        music.play();
-
-        document.querySelector(".music").innerHTML="🔊";
+        music.play().then(()=>{
+            document.querySelector(".music").innerHTML="🔊";
+        }).catch(()=>{});
 
     }else{
 
